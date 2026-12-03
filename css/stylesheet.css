@@ -1,0 +1,19 @@
+/* Logo text */
+.logo a{
+    text-decoration: none;
+    color: rgb(214, 150, 1);
+    display: flex;
+    justify-content: center;
+}
+
+/* Center nav links */
+.nav{
+    display: flex;
+    justify-content: center;
+}
+
+/* Add padding to nav li */
+.nav li {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
