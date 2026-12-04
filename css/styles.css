@@ -4,6 +4,8 @@
     color: rgb(214, 150, 1);
     display: flex;
     justify-content: center;
+    font-size: 2rem;
+    padding: 50px;
 }
 
 /* Center nav links */
@@ -17,3 +19,19 @@
     padding-left: 2rem;
     padding-right: 2rem;
 }
+
+/* center and space image*/
+section.hero-img {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 2rem 1rem;
+}
+
+.river-under-moon {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+
