@@ -70,3 +70,11 @@ section.hero-img {
     padding-top: 6rem;
     padding-bottom: 2rem;
 }
+
+/* Center Tabs */
+.tab-pane, ul{
+    text-align: center;
+    width: 50rem;
+    margin: 0 auto;
+    list-style: none;
+}
