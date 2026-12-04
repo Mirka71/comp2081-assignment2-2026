@@ -46,7 +46,8 @@
      </section>
 
      <!-- Bootstrap Carousel -> https://getbootstrap.com/docs/6.0/components/carousel/-->
-      <section id="carousel-series" class="carousel slide" data-bs-ride="carousel">
+      <section id="carouselBooks" class="carousel slide" data-bs-ride="carousel">
+
 
         <!-- Carousel Title -->
         <div class="carousel-title">
@@ -55,7 +56,7 @@
 
             <article class="carousel-container">
                 <!-- Add Buttons -->
-                <div class="indicators">
+                <div class="carousel-indicators">
                     <!-- Author: Erin Hunter -->
                     <button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Erin Hunter"></button>
 
@@ -65,25 +66,45 @@
                     <!-- Warrior Cats Shadow -->
                     <button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="2" aria-label="wind"></button>
                 </div>
+                <div class="carousel-inner">
+                    <figure class="carousel-item active">
+                        <img src="images/erinhunter.jpg" alt="Image of Erin Hunter">
+                        <figcaption class="carousel-description">
+                            <h4>Vicky Holmes</h4>
+                            <p>The team of authors behind the Warrior Cats series go by the name Erin Hunter.</br> However, the idea for Warrior Cats came from Vicky Holmes. She created the plots for the series and took part in writing/editing.</p>
+                        </figcaption>
+                        <!-- Source: Who is Erin Hunter?. Warrior Cats. (2026, May 5). https://warriorcats.com/content/article/who-is-erin-hunter -->
+                    </figure>
 
-                <figure class="carousel-item active">
-                    <img src="images/erinhunter.jpg" alt="Image of Erin Hunter">
-                    <figcaption class="carousel-description">
-                        <h4>Vicky Holmes</h4>
-                        <p>The team of authors behind the Warrior Cats series go by the name Erin Hunter. However, the idea for Warrior Cats came from Vicky Holmes. She created the plots for the series and took part in writing/editing.</p>
-                    </figcaption>
-                    <!-- Source: Who is Erin Hunter?. Warrior Cats. (2026, May 5). https://warriorcats.com/content/article/who-is-erin-hunter -->
-                </figure>
+                    <!-- Shadow -->
+                    <figure class="carousel-item">
+                        <img src="images/warriorcats-shadowcover.jpg" alt="Image of Warrior Cats Shadow">
+                        <figcaption class="carousel-description">
+                            <h4>Warrior Cats: A Starless Clan - Shadow</h4>
+                        </figcaption>
+                    </figure>
 
-                <!-- Shadow -->
-                <figure class="carousel-item active">
-                    <img src="images/warriorcats-shadowcover.jpg" alt="Image of Warrior Cats Shadow">
-                    <figcaption class="carousel-description">
-                        <h4>Warrior Cats: A Starless Clan - Shadow</h4>
-                    </figcaption>
-                </figure>
+                    <!-- Wind -->
+                    <figure class="carousel-item">
+                        <img src="images/warriorcats-windcover.jpg" alt="Image of Warrior Cats Wind">
+                        <figcaption class="carousel-description">
+                            <h4>Warrior Cats: A Starless Clan - Wind</h4>
+                        </figcaption>
 
+                    </figure>
+                </div>
             </article>
+
+            <!-- Previous and Next buttons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselBooks" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselBooks" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
 
       </section>
 

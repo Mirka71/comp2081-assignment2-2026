@@ -35,4 +35,22 @@ section.hero-img {
   opacity: 70%;
 }
 
+/* Adjust pictures to fit into carousel */
+.carousel-item img{
+    height: 500px;
+    width: 500px;
+}
 
+/* Center entire carousel */
+.carousel-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Align carousel title */
+.carousel-title{
+    text-align: center;
+}
