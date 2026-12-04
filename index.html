@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Warrior Cats: A Starless Clan</title>
+    <title>Warriors: A Starless Clan</title>
 
     <!-- Bootstrap CSS link -->
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
@@ -60,10 +60,10 @@
                     <!-- Author: Erin Hunter -->
                     <button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Erin Hunter"></button>
 
-                    <!-- Warrior Cats Shadow -->
+                    <!-- Warriors Shadow -->
                     <button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="1" aria-label="shadow"></button>
 
-                    <!-- Warrior Cats Wind -->
+                    <!-- Warriors Wind -->
                     <button type="button" data-bs-target="#carouselBooks" data-bs-slide-to="2" aria-label="wind"></button>
                 </div>
                 <div class="carousel-inner">
@@ -78,17 +78,17 @@
 
                     <!-- Shadow -->
                     <figure class="carousel-item">
-                        <img src="images/warriorcats-shadowcover.jpg" alt="An image of Warrior Cats: A Starless Clan - Shadow">
+                        <img src="images/warriorcats-shadowcover.jpg" alt="An image of Warriors: A Starless Clan - Shadow">
                         <figcaption class="carousel-description">
-                            <h4>Warrior Cats: A Starless Clan - Shadow</h4>
+                            <h4>Warriors: A Starless Clan - Shadow</h4>
                         </figcaption>
                     </figure>
 
                     <!-- Wind -->
                     <figure class="carousel-item">
-                        <img src="images/warriorcats-windcover.jpg" alt="An image of Warrior Cats: A Starless Clan - Wind">
+                        <img src="images/warriorcats-windcover.jpg" alt="An image of Warriors: A Starless Clan - Wind">
                         <figcaption class="carousel-description">
-                            <h4>Warrior Cats: A Starless Clan - Wind</h4>
+                            <h4>Warriors: A Starless Clan - Wind</h4>
                         </figcaption>
 
                     </figure>
@@ -111,25 +111,48 @@
       <!-- Bootstrap Tabs for new book release -> https://getbootstrap.com/docs/6.0/components/tab/ -->
        <section class="new-release">
 
-        <!-- Picture of Warrior Cats: A Starless Clan - River (The new release) -->
+        <!-- Picture of Warriors: A Starless Clan - River (The new release) -->
         <figure class="river-cover">
             <h1>The Newest Release</h1>
-            <img src="images/river.png" alt="An image of Warrior Cats: A Starless Clan - River" />
+            <img src="images/warriorcats-rivercover.jpg" alt="An image of Warriors: A Starless Clan - River" />
         </figure>
 
         <article class="book-details">
             <ul class="nav nav-tabs" id="riverTab" role="tablist">
+
+                <!-- Synopsis Tab -->
                 <li class="nav-item" role="presentation">
                     <button class="nav-link active" id="synopsis-tab" data-bs-toggle="tab" data-bs-target="#synopsis-tab-pane" type="button" role="tab" aria-controls="synopsis-tab-pane" aria-selected="true">
                         Synopsis
                     </button>
-
                 </li>
-
+                
+                <!-- Publisher Info Tab -->
+                 <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="publisher-tab" data-bs-toggle="tab" data-bs-target="#publisher-tab-pane" type="button" role="tab" aria-controls="publisher-tab-pane" aria-selected="false">
+                        Publisher Info
+                    </button>
+                 </li>
             </ul>
 
-        </article>
+            <!-- Tab Content Synopsis-->
+            <article class="tab-content" id="riverTabContent">
+                <div class="tab-pane show active" id="synopsis-tab-pane" role="tabpanel" aria-labelledby="synopsis-tab" tabindex="0">
+                    <p>"A dark age has given way to an era of peace in the five warrior Clans, and with it comes a promise of hope. As their leaders deliberate on unprecedented changes to the warrior code, three young warriors set their paws on the paths that will decide their futures."(Warriors Wiki, n.d.)</p>
+                    <!-- Source:  River | Warriors wiki | fandom. (n.d.-c). https://warriors.fandom.com/wiki/River_(book)  -->
+                </div>
 
+            <!-- Tab Content Publisher-->
+                <div class="tab-pane" id="publisher-tab-pane" role="tabpanel" aria-labelledby="publisher-tab" tabindex="0">
+                    <ul>
+                        <li>Title: Warriors: A Starless Clan - River</li>
+                        <li>Author: Erin Hunter</li>
+                        <li>Publisher: HarperCollinsPublishers</li>
+                        <li>ISBN: 978-0-06-305012-9</li>
+                    </ul>
+                </div>
+            </article>
+        </article>
        </section>
 
 
