@@ -68,6 +68,12 @@ section.hero-img {
     text-align: center;
 }
 
+/* couldnt get the icons to look normal
+.carousel-control-prev-icon, .carousel-control-next-icon{
+    height: 100px;
+    width: 100px;
+} */
+
 /* Size And Center New Release Picture */
 .river-cover img{
     height: 600px;
