@@ -167,11 +167,21 @@ section.hero-img {
 
 } */
 
-/* Adding space around the accordion */
+/* Making the accordion wider */
 .accordion{
     max-width: 100%;
     width: 100rem;
     padding: 1rem;
     margin: 0 auto;
 }
+}
+
+/* Responsive layout for tablets */
+@media (min-width: 580px) {
+/* Adding space around the accordion */
+
+.accordion{
+    padding: 4rem 10rem;
+}
+
 }
